@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+.counter{
+  background-color: #242424;
+  color: white;
+  border: solid red;
+  padding: 2rem;
+  margin: 2rem;
+}
+.counter-btn{
+  margin: 1rem;
+}
+h1{
+  padding: 5rem;
+  margin-right: 250px;
+}
+.aggiorna{
+  background-color: #6d6969;
+  color: white;
+  border: solid rgb(20, 35, 177);
+  padding: 2rem;
+  margin: 2rem;
+}
+.loader{
+  display: flex;
+  width: 128px;
+  border: solid rgb(15, 100, 139);
+  border-radius: 12px;
+  background-color: rgb(7, 103, 212);
+}
+.spinner{
+  border: solid rgb(15, 100, 139);
+  border-radius: 12px;
+  background-color: rgb(1, 35, 73);
+  height: 24px;
+  width: 24px;
+}
+.input-reattivo{
+  background-color: #0ca062;
+  color: rgb(0, 0, 0);
+  border: solid rgb(13, 41, 0);
+  padding: 2rem;
+  margin: 2rem;
+}
